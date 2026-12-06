@@ -19,9 +19,10 @@ from app.ui.worker import run_in_thread
 
 
 def sync_user_data() -> str:
-    """참조 데이터·이번 융재·교환 코드를 사용자 폴더에 갱신."""
+    """참조 데이터·이번 융재(맵 이미지 포함)·교환 코드를 사용자 폴더에 갱신."""
     user = config.user_dir()
-    return sync_all(user / "reference.json", user / "season.json", user / "codes.json")
+    return sync_all(user / "reference.json", user / "season.json", user / "codes.json",
+                    map_dir=user / "map", bundled_map_dir=config.resource_path("data/map"))
 
 
 class MainWindow(QMainWindow):

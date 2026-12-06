@@ -7,6 +7,7 @@ Set-Location $PSScriptRoot
     --add-data "data\gacha_rates.json;data" `
     --add-data "data\reference.json;data" `
     --add-data "data\season.json;data" `
+    --add-data "data\map;data\map" `
     --add-data "data\links.json;data" `
     --add-data "data\codes.json;data" `
     main.py

@@ -31,6 +31,12 @@ def data_file(name: str) -> Path:
     return user_copy if user_copy.exists() else resource_path(f"data/{name}")
 
 
+def map_image(name: str) -> Path:
+    """융재 맵 노드·타일 이미지 (예: 'node-boss'). 갱신 때 받은 사용자 폴더 사본을 먼저 찾는다."""
+    user_copy = user_dir() / "map" / f"{name}.webp"
+    return user_copy if user_copy.exists() else resource_path(f"data/map/{name}.webp")
+
+
 RATES_PATH = resource_path("data/gacha_rates.json")
 LINKS_PATH = resource_path("data/links.json")
 REFERENCE_PATH = data_file("reference.json")

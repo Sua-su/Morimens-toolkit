@@ -1,11 +1,13 @@
-"""이번 융재금구 기수 정보: 웨이브별 보스·시작 유물·인기 각성체·인기 파티."""
+"""이번 융재금구 기수 정보: 웨이브별 맵·보스·시작 유물·인기 각성체·인기 파티."""
 import re
 from html import escape
 
+from PySide6.QtCore import Qt
 from PySide6.QtWidgets import QHBoxLayout, QLabel, QListWidget, QSplitter, QTextBrowser, QVBoxLayout, QWidget
 
 from app.db import Store
 from app.reference import norm
+from app.ui.season_map import SeasonMap
 
 _PLACEHOLDER_RE = re.compile(r"\[[^\]]*\]")
 
@@ -32,11 +34,16 @@ class SeasonPage(QWidget):
             boss = ", ".join(w.get("bosses", [])) or "-"
             self.waves.addItem(f"{w['wave']}웨이브 — {boss}")
         self.waves.currentRowChanged.connect(self._show)
+        self.map = SeasonMap()
         self.view = QTextBrowser()
 
+        right = QSplitter(Qt.Orientation.Vertical)
+        right.addWidget(self.map)
+        right.addWidget(self.view)
+        right.setSizes([380, 420])
         split = QSplitter()
         split.addWidget(self.waves)
-        split.addWidget(self.view)
+        split.addWidget(right)
         split.setSizes([300, 800])
         layout = QVBoxLayout(self)
         top = QHBoxLayout()
@@ -56,9 +63,11 @@ class SeasonPage(QWidget):
     def _show(self, row: int):
         waves = self.season.get("waves", [])
         if not 0 <= row < len(waves):
+            self.map.set_nodes([])
             self.view.clear()
             return
         w = waves[row]
+        self.map.set_nodes(w.get("map", []))
         mine = self._my_awakers()
 
         def name(n: str) -> str:
