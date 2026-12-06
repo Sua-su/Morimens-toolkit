@@ -2,6 +2,8 @@
 Set-Location $PSScriptRoot
 & .\.venv\Scripts\pyinstaller.exe --noconfirm --onefile --windowed `
     --name MorimensToolkit `
+    --icon "icon\icon.ico" `
+    --add-data "icon\icon.ico;icon" `
     --add-data "data\gacha_rates.json;data" `
     --add-data "data\reference.json;data" `
     --add-data "data\season.json;data" `
