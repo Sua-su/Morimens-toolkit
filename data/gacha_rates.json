@@ -1,0 +1,35 @@
+{
+  "_source": "gamerch 忘却前夜 Wiki (https://gamerch.com/morimens/937844). 패치로 수치가 바뀌면 이 파일만 수정하세요.",
+  "cost_per_pull": 200,
+  "banners": {
+    "limited_char": {
+      "label": "한정 캐릭터",
+      "ssr_rate": 0.0303,
+      "hard_pity": 30,
+      "pickup_rate": 0.3333,
+      "max_losses": 2
+    },
+    "limited_wheel": {
+      "label": "한정 운명의 패(명륜)",
+      "ssr_rate": 0.0303,
+      "hard_pity": 30,
+      "pickup_rate": 0.5,
+      "max_losses": 2
+    },
+    "standard": {
+      "label": "상시 (SSR 아무거나)",
+      "ssr_rate": 0.0303,
+      "hard_pity": 30,
+      "pickup_rate": 1.0,
+      "max_losses": 0
+    },
+    "standard_specific": {
+      "label": "상시 (특정 SSR 캐릭터)",
+      "_note": "pickup_rate는 실행 시 1/상시 SSR 수로 덮어씀. 픽업 보장 없음(max_losses=null).",
+      "ssr_rate": 0.0303,
+      "hard_pity": 30,
+      "pickup_rate": 0.041666666666666664,
+      "max_losses": null
+    }
+  }
+}

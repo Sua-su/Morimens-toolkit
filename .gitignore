@@ -1,0 +1,52 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# 가상환경
+.venv/
+venv/
+env/
+
+# 테스트 / 도구 캐시
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ---- PyInstaller 빌드 산출물 ----
+build/
+dist/
+*.spec
+
+# ---- 공유용 패키지 (tools/package.py 결과물) ----
+*.zip
+
+# ---- 앱 데이터 ----
+# 실제 DB는 %APPDATA%\MorimensToolkit\toolkit.db 에 저장되지만, 테스트·실수로 생긴 파일 방지
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# ---- 로그 / 임시 파일 ----
+*.log
+*.tmp
+*.bak
+
+# ---- 에디터 / IDE ----
+.vscode/
+.idea/
+*.swp
+
+# ---- OS ----
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- 로컬 설정 / 비밀 정보 ----
+.env
+.env.*
+.claude/settings.local.json

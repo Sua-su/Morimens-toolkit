@@ -1,0 +1,1609 @@
+{
+ "_source": "Morimens.Info.kr 기여자 (CC BY-NC-SA 4.0) https://github.com/Morimenz-kr/Morimens.Info.kr",
+ "awakers": [
+  {
+   "id": "24",
+   "name": "「24」",
+   "aliases": [],
+   "realm": "혼돈",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "nautila",
+   "name": "노틸라",
+   "aliases": [],
+   "realm": "혼돈",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "nymphaea",
+   "name": "님피아",
+   "aliases": [],
+   "realm": "혼돈",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "ryker",
+   "name": "라이커",
+   "aliases": [],
+   "realm": "혼돈",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "lily",
+   "name": "릴리",
+   "aliases": [],
+   "realm": "혼돈",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "mouchette",
+   "name": "무셰트",
+   "aliases": [
+    "모샤"
+   ],
+   "realm": "혼돈",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "vivian",
+   "name": "비비안",
+   "aliases": [],
+   "realm": "혼돈",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "GOgier",
+   "name": "서약·오지에",
+   "aliases": [],
+   "realm": "혼돈",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "alva",
+   "name": "엘바",
+   "aliases": [
+    "앨바"
+   ],
+   "realm": "혼돈",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "doll_inferno",
+   "name": "융해 · 돌",
+   "aliases": [],
+   "realm": "혼돈",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "lotan_cetarchon",
+   "name": "침식 · 로탄",
+   "aliases": [],
+   "realm": "혼돈",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "karen",
+   "name": "카렌",
+   "aliases": [],
+   "realm": "혼돈",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "kathigu-ra",
+   "name": "카티구라",
+   "aliases": [],
+   "realm": "혼돈",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "tawil",
+   "name": "타비",
+   "aliases": [],
+   "realm": "혼돈",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "pandia",
+   "name": "판디아",
+   "aliases": [],
+   "realm": "혼돈",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "hameln",
+   "name": "하멜른",
+   "aliases": [],
+   "realm": "혼돈",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "ramona_timeworn",
+   "name": "회귀 · 라모나",
+   "aliases": [
+    "환행 · 라모나"
+   ],
+   "realm": "혼돈",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": true
+  },
+  {
+   "id": "goliath",
+   "name": "골리아",
+   "aliases": [],
+   "realm": "심해",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "murphy",
+   "name": "머피",
+   "aliases": [],
+   "realm": "심해",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "vortice",
+   "name": "모스",
+   "aliases": [],
+   "realm": "심해",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "miryam",
+   "name": "미리암",
+   "aliases": [],
+   "realm": "심해",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "sanga",
+   "name": "산",
+   "aliases": [],
+   "realm": "심해",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "celeste",
+   "name": "셀레스트",
+   "aliases": [
+    "살레스트"
+   ],
+   "realm": "심해",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "tulu_godking",
+   "name": "신왕·툴루",
+   "aliases": [
+    "신왕 툴루",
+    "신왕툴루"
+   ],
+   "realm": "심해",
+   "grade": "UR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "aurita",
+   "name": "오레타",
+   "aliases": [],
+   "realm": "심해",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "caecus",
+   "name": "카이커스",
+   "aliases": [],
+   "realm": "심해",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "coporsant",
+   "name": "코퍼산트",
+   "aliases": [],
+   "realm": "심해",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "Murphy_Fauxborn",
+   "name": "탄망 · 머피",
+   "aliases": [],
+   "realm": "심해",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "tulu",
+   "name": "툴루",
+   "aliases": [],
+   "realm": "심해",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "faros",
+   "name": "파로스",
+   "aliases": [],
+   "realm": "심해",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "pontos",
+   "name": "폰토스",
+   "aliases": [],
+   "realm": "심해",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "doresain",
+   "name": "도어세인",
+   "aliases": [],
+   "realm": "혈육",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "leigh",
+   "name": "레이아",
+   "aliases": [
+    "레아"
+   ],
+   "realm": "혈육",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "saya",
+   "name": "사야",
+   "aliases": [],
+   "realm": "혈육",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "salvador",
+   "name": "살바도르",
+   "aliases": [],
+   "realm": "혈육",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "xu",
+   "name": "서",
+   "aliases": [],
+   "realm": "혈육",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "sorel",
+   "name": "소렐",
+   "aliases": [],
+   "realm": "혈육",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "agrippa",
+   "name": "아그리파",
+   "aliases": [],
+   "realm": "혈육",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "aigis",
+   "name": "아이기스",
+   "aliases": [],
+   "realm": "혈육",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "uvhash",
+   "name": "유우하시",
+   "aliases": [],
+   "realm": "혈육",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "caraboo",
+   "name": "카라부",
+   "aliases": [],
+   "realm": "혈육",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "thais",
+   "name": "타이스",
+   "aliases": [],
+   "realm": "혈육",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "faint",
+   "name": "파인트",
+   "aliases": [
+    "페인트"
+   ],
+   "realm": "혈육",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "pickman",
+   "name": "픽맨",
+   "aliases": [],
+   "realm": "혈육",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "helot_catena",
+   "name": "혈쇄 · 히로",
+   "aliases": [],
+   "realm": "혈육",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "helot",
+   "name": "히로",
+   "aliases": [],
+   "realm": "혈육",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "dafoodil",
+   "name": "다포딜",
+   "aliases": [],
+   "realm": "초차원",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "liz",
+   "name": "리즈",
+   "aliases": [],
+   "realm": "초차원",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "arachne",
+   "name": "아라크네",
+   "aliases": [],
+   "realm": "초차원",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "erica",
+   "name": "에리카",
+   "aliases": [],
+   "realm": "초차원",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "horla",
+   "name": "오를라",
+   "aliases": [],
+   "realm": "초차원",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "wanda",
+   "name": "완다",
+   "aliases": [],
+   "realm": "초차원",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "winkle",
+   "name": "윙클",
+   "aliases": [
+    "웬코르"
+   ],
+   "realm": "초차원",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "jenkin",
+   "name": "젠킨",
+   "aliases": [],
+   "realm": "초차원",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "castor",
+   "name": "카스토르",
+   "aliases": [],
+   "realm": "초차원",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "casiah",
+   "name": "카시아",
+   "aliases": [],
+   "realm": "초차원",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "clementine",
+   "name": "클레멘타인",
+   "aliases": [],
+   "realm": "초차원",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "tinct",
+   "name": "틴커트",
+   "aliases": [],
+   "realm": "초차원",
+   "grade": "SSR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "pollux",
+   "name": "폴룩스",
+   "aliases": [],
+   "realm": "초차원",
+   "grade": "SSR",
+   "pool": "한정",
+   "in_standard": false
+  },
+  {
+   "id": "doll",
+   "name": "돌",
+   "aliases": [],
+   "realm": "혼돈",
+   "grade": "SR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "ramona",
+   "name": "라모나",
+   "aliases": [],
+   "realm": "혼돈",
+   "grade": "SR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "lotan",
+   "name": "로탄",
+   "aliases": [],
+   "realm": "혼돈",
+   "grade": "SR",
+   "pool": "상시",
+   "in_standard": true
+  },
+  {
+   "id": "ogier",
+   "name": "오지에",
+   "aliases": [],
+   "realm": "혼돈",
+   "grade": "SR",
+   "pool": "상시",
+   "in_standard": true
+  }
+ ],
+ "wheels": [
+  {
+   "name": "영혼의 탄생",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "아쿠트의 봄",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "태양의 추락",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "폐허로부터의 부활",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "극야와 새벽",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "순은의 초심",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "다시 만날 거야",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "별들에게",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "미답의 땅",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "개강일",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "파트너 특훈",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "카운트다운 순간",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "상자 속 천진난만",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "이상한 나라의 릴리",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "도박의 지혜",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "은밀한 오후 휴식 시간",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "벚꽃 아래의 미혹",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "위를 향한 추락",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "영혼의 동조",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "어둠에서 어둠으로",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "이마고의 진료실",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "다음 비 오는 날",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "행운의 시간",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "영원한 진혼곡",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "거꾸로 가는 시계",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "기억의 나선",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "고통을 넘어",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "호박색 죽음",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "소리 없는 잔치",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "떠도는 욕망",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "죽음을 넘어",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "이형체의 포식",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "별하늘의 짐승",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "감춰진 수레바퀴",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "견고한 의지",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "허무로 추락하는 인형",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "부패의 선물",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "기사의 맹세",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "광란의 세계 끝에서",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "하늘의 추락",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "태양을 향한 피어남",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "선지자의 수수께끼",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "폭우 속에서",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "인도하는 돛",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "바다의 꿈",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "산호 여인의 죽음",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "신왕의 찬송가",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "상처받은 지느러미",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "거인의 검",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "신앙의 힘",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "은밀한 탄생",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "성화 속 길잡이",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "어둠 속의 안식",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "먼 곳의 에덴",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "살아있는 감옥",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "잠들지 않는 소망",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "장미의 이름으로",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "겨울밤의 추억",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "탐식의 이야기",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "삼켜진 자장가",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "자비로운 양육",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "족쇄를 벗어던진 날",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "신언의 석판",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "창백한 후예",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "안식의 입맞춤",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "사실주의 역설",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "진홍빛으로 가라앉다",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "혈육의 광연",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "부질없는 찡그림",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "세상이 향기로 물들기를",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "달콤한 열매의 낭설",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "환희의 마법 공연",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "왜곡된 기사의 서사시",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "가장 소중한 수집품",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "숨겨진 고통",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "견딜 수 없는 자유",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "끝나지 않는 계산",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "속박된 노래",
+   "grade": "SSR",
+   "exclusive": false
+  },
+  {
+   "name": "길 없는 길",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "노심융해",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "여왕의 계율",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "시첩의 끝구절",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "돌고 도는 춤사위",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "영원한 직조의 그물",
+   "grade": "SSR",
+   "exclusive": true
+  },
+  {
+   "name": "책임의 무게",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "정신 집중",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "고통의 저주",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "절단과 상처",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "밤의 그림자 속에서",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "모험 가방",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "죽음의 해부",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "나의 소중한 친구에게",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "기억증후군",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "마음의 장벽",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "임계점",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "귀족의 지팡이",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "정보가 곧 생명",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "모임의 순간",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "존재하지 않는 곳",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "망각의 손",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "청석 왕좌",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "마녀의 모자",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "무수한 총애의 시선",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "푸른 고리 독소",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "35mm의 마법",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "빙하 아래에 잠든",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "이살라우의 주시",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "거울 속의 사람",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "은빛 물고기의 결심",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "작별의 키스",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "심연의 부름",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "지난날의 꽃과 시",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "이성의 등불",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "운명의 룰렛",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "끝없는 연주",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "설산이 녹을 때까지",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "진리의 문",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "목동의 지팡이",
+   "grade": "SR",
+   "exclusive": false
+  },
+  {
+   "name": "최면 진자",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "바다의 길잡이",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "고독한 깃털",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "진미",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "임박한 태양",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "갈망의 붓",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "성자의 얼굴",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "백합의 미끼",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "갇힌 발광",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "숙명의 물레",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "진흙 속의 동화",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "갈림길을 가리키는 나침반",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "불멸의 곯은 뼈",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "평온한 진실",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "그림자처럼 따라붙는 과거",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "그녀와 그녀의 나무 구멍",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "불멸의 꿈",
+   "grade": "SR",
+   "exclusive": true
+  },
+  {
+   "name": "폭식",
+   "grade": "R",
+   "exclusive": false
+  },
+  {
+   "name": "광란",
+   "grade": "R",
+   "exclusive": false
+  },
+  {
+   "name": "총애",
+   "grade": "R",
+   "exclusive": false
+  },
+  {
+   "name": "발현",
+   "grade": "R",
+   "exclusive": false
+  },
+  {
+   "name": "환각",
+   "grade": "R",
+   "exclusive": false
+  },
+  {
+   "name": "밀담",
+   "grade": "R",
+   "exclusive": false
+  },
+  {
+   "name": "희망",
+   "grade": "R",
+   "exclusive": false
+  },
+  {
+   "name": "계시",
+   "grade": "R",
+   "exclusive": false
+  },
+  {
+   "name": "징벌",
+   "grade": "R",
+   "exclusive": false
+  },
+  {
+   "name": "축복",
+   "grade": "R",
+   "exclusive": false
+  },
+  {
+   "name": "활성",
+   "grade": "R",
+   "exclusive": false
+  },
+  {
+   "name": "추방",
+   "grade": "R",
+   "exclusive": false
+  },
+  {
+   "name": "흡입",
+   "grade": "R",
+   "exclusive": false
+  },
+  {
+   "name": "숙성",
+   "grade": "R",
+   "exclusive": false
+  },
+  {
+   "name": "탐욕",
+   "grade": "R",
+   "exclusive": false
+  },
+  {
+   "name": "통찰",
+   "grade": "R",
+   "exclusive": false
+  },
+  {
+   "name": "아직 보내지 않은 꽃",
+   "grade": "N",
+   "exclusive": false
+  },
+  {
+   "name": "진창을 밟고 있는 장미",
+   "grade": "N",
+   "exclusive": false
+  }
+ ],
+ "keys": [
+  {
+   "name": "주사 수호"
+  },
+  {
+   "name": "쥐의 지혜"
+  },
+  {
+   "name": "순백의 첫 만남"
+  },
+  {
+   "name": "불평등한 교환"
+  },
+  {
+   "name": "불멸의 장례식"
+  },
+  {
+   "name": "영원한 집착"
+  },
+  {
+   "name": "머릿속의 목소리"
+  },
+  {
+   "name": "작은 소원"
+  },
+  {
+   "name": "오레타의 보물"
+  },
+  {
+   "name": "포효하는 피와 모래"
+  },
+  {
+   "name": "마지막 서약"
+  },
+  {
+   "name": "순간의 영원"
+  },
+  {
+   "name": "뼈를 침식하는 포옹"
+  },
+  {
+   "name": "호숫가의 회상"
+  },
+  {
+   "name": "회귀의 문을 넘어"
+  },
+  {
+   "name": "부패의 연회"
+  },
+  {
+   "name": "기적의 강림"
+  },
+  {
+   "name": "거인의 패도"
+  },
+  {
+   "name": "그녀의 전부"
+  },
+  {
+   "name": "장미의 승리"
+  },
+  {
+   "name": "회색 안개의 진상"
+  },
+  {
+   "name": "한여름의 꿈"
+  },
+  {
+   "name": "봄의 현시"
+  },
+  {
+   "name": "검은 백조의 춤사위"
+  },
+  {
+   "name": "바다의 의식"
+  },
+  {
+   "name": "한 발의 총성"
+  },
+  {
+   "name": "산맥의 각오"
+  },
+  {
+   "name": "유일한 씨앗"
+  },
+  {
+   "name": "문을 여는 답"
+  },
+  {
+   "name": "네 번째 악장"
+  },
+  {
+   "name": "허무의 역병"
+  },
+  {
+   "name": "별들의 가호"
+  },
+  {
+   "name": "주점의 문"
+  },
+  {
+   "name": "특별 치료"
+  },
+  {
+   "name": "사라지지 않는 번개"
+  },
+  {
+   "name": "어긋난 운명"
+  },
+  {
+   "name": "사냥의 결의"
+  },
+  {
+   "name": "꺼지지 않는 태양"
+  },
+  {
+   "name": "잔혹한 인사"
+  },
+  {
+   "name": "정지된 한여름의 추억"
+  },
+  {
+   "name": "허세의 색채색"
+  },
+  {
+   "name": "피눈물의 성심"
+  },
+  {
+   "name": "아름다운 꿈의 순간"
+  },
+  {
+   "name": "기울어진 배"
+  },
+  {
+   "name": "소원을 다시 만나다"
+  },
+  {
+   "name": "안개 경계에서 온"
+  },
+  {
+   "name": "운명의 궤도"
+  },
+  {
+   "name": "심집순이의 옛이야기"
+  },
+  {
+   "name": "세말 불꽃놀이"
+  },
+  {
+   "name": "신세계를 위하여"
+  },
+  {
+   "name": "익사한 순수"
+  },
+  {
+   "name": "마음이 허한 사람"
+  },
+  {
+   "name": "고래를 삼킨 폭풍"
+  },
+  {
+   "name": "거짓이 아닌 것"
+  },
+  {
+   "name": "끝없이 쓰여지는 새 장"
+  },
+  {
+   "name": "밤에서 태어난 알"
+  },
+  {
+   "name": "무너지지 않은 왕좌"
+  }
+ ],
+ "covenants": [
+  {
+   "name": "4월의 찬가"
+  },
+  {
+   "name": "생명력 착취"
+  },
+  {
+   "name": "약재의 꿈"
+  },
+  {
+   "name": "먼 곳의 잔치"
+  },
+  {
+   "name": "기계장치의 신"
+  },
+  {
+   "name": "재진화"
+  },
+  {
+   "name": "황야의 늑대"
+  },
+  {
+   "name": "저주받은 토끼"
+  },
+  {
+   "name": "핏빛의 포옹"
+  },
+  {
+   "name": "진홍빛 심동"
+  },
+  {
+   "name": "뒤틀린 쌍둥이 · 흑"
+  },
+  {
+   "name": "뒤틀린 쌍둥이 · 백"
+  },
+  {
+   "name": "유기 형태"
+  },
+  {
+   "name": "이율 배반"
+  },
+  {
+   "name": "광합성 제례"
+  },
+  {
+   "name": "36호실의 고리"
+  },
+  {
+   "name": "소녀의 번데기"
+  },
+  {
+   "name": "달콤한 점액동물"
+  },
+  {
+   "name": "묘지의 속삭임"
+  },
+  {
+   "name": "무구의 계시록"
+  },
+  {
+   "name": "바다에서 돌아오는 길"
+  },
+  {
+   "name": "달을 만들다"
+  },
+  {
+   "name": "불운의 재림"
+  },
+  {
+   "name": "살아 있는 의지"
+  }
+ ],
+ "exclusive_groups": [
+  [
+   "라모나",
+   "회귀 · 라모나"
+  ]
+ ]
+}

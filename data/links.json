@@ -1,0 +1,59 @@
+{
+  "_note": "앱의 '링크' 메뉴에 표시되는 외부 사이트. 내용은 각 사이트에 있으며 이 앱에 복사하지 않는다.",
+  "groups": [
+    {
+      "title": "한국",
+      "links": [
+        {"title": "모사그 대학 (Morimens.Info.kr)", "url": "https://morimenz-kr.github.io/Morimens.Info.kr/index.html",
+         "desc": "각성체·명륜·비밀계약 정보, 보유 현황, 융재 시뮬레이터"},
+        {"title": "아카라이브 망각전야 채널", "url": "https://arca.live/b/forgettingeve",
+         "desc": "공략·정보·융재 후기 커뮤니티"},
+        {"title": "디시인사이드 망각전야 마이너 갤러리", "url": "https://gall.dcinside.com/mgallery/board/lists/?id=morimen",
+         "desc": "커뮤니티"}
+      ]
+    },
+    {
+      "title": "일본",
+      "links": [
+        {"title": "忘却前夜 wiki (wikiwiki.jp)", "url": "https://wikiwiki.jp/morimensjp/",
+         "desc": "일본 유저 위키: 覚醒体(각성체)·運命の札(명륜)·密約(비밀계약)·스토리"},
+        {"title": "Gamerch 忘却前夜 攻略Wiki", "url": "https://gamerch.com/morimens/",
+         "desc": "일본 공략 위키 홈"},
+        {"title": "Gamerch 全キャラ一覧 (전체 캐릭터)", "url": "https://gamerch.com/morimens/928540",
+         "desc": "캐릭터별 평가·레어도·界域(영역)·타입"},
+        {"title": "Gamerch 最強キャラ・Tierリスト", "url": "https://gamerch.com/morimens/928671",
+         "desc": "티어 리스트"},
+        {"title": "Gamerch 最強パーティ編成", "url": "https://gamerch.com/morimens/936059",
+         "desc": "추천 파티 편성"},
+        {"title": "Gamerch 運命の札一覧 (명륜)", "url": "https://gamerch.com/morimens/934133",
+         "desc": "명륜 목록"},
+        {"title": "Gamerch 密約一覧 (비밀계약)", "url": "https://gamerch.com/morimens/938809",
+         "desc": "비밀계약 목록"},
+        {"title": "Gamerch 天井・ガチャシステム", "url": "https://gamerch.com/morimens/937844",
+         "desc": "가챠 확률·천장 (이 앱 확률 수치의 출처)"},
+        {"title": "AppMatch 忘却前夜 攻略wiki", "url": "https://games.appmatch.jp/gamewiki/boukyakuzenya/",
+         "desc": "일본 공략 위키"}
+      ]
+    },
+    {
+      "title": "중국",
+      "links": [
+        {"title": "TapTap 忘却前夜", "url": "https://www.taptap.cn/app/364992",
+         "desc": "중국 TapTap 공식 페이지·커뮤니티"}
+      ]
+    },
+    {
+      "title": "글로벌 / 공식",
+      "links": [
+        {"title": "Steam 상점 페이지", "url": "https://store.steampowered.com/app/3052450/Morimens/",
+         "desc": "공지·패치 노트"},
+        {"title": "공식 Discord", "url": "https://discord.com/game/morimens-1303765883453182024",
+         "desc": "글로벌 공식 디스코드"},
+        {"title": "TapTap (글로벌)", "url": "https://www.taptap.io/app/163577",
+         "desc": "글로벌 TapTap 페이지"},
+        {"title": "kaiden.gg Morimens", "url": "https://www.kaiden.gg/morimens/",
+         "desc": "영문 위키·티어·가이드"}
+      ]
+    }
+  ]
+}
